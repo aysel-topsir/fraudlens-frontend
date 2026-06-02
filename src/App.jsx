@@ -633,11 +633,6 @@ function calculateFraud1Ratios(values) {
       value: safeDivide(satislarinMaliyeti, stoklar),
     },
     {
-      code: "H / TA",
-      formula: "Hasılat / Ticari Alacaklar",
-      value: safeDivide(hasilat, ticariAlacaklar),
-    },
-    {
       code: "H / TV",
       formula: "Hasılat / Toplam Varlıklar",
       value: safeDivide(hasilat, toplamVarliklar),
@@ -646,11 +641,6 @@ function calculateFraud1Ratios(values) {
       code: "H / Ö",
       formula: "Hasılat / Toplam Özkaynaklar",
       value: safeDivide(hasilat, toplamOzkaynaklar),
-    },
-    {
-      code: "H / MDV",
-      formula: "Hasılat / Maddi Duran Varlıklar",
-      value: safeDivide(hasilat, maddiDuranVarliklar),
     },
   ];
 }
@@ -759,16 +749,6 @@ function calculateFraud2Ratios(values) {
       code: "MDV / TÖ",
       formula: "Maddi Duran Varlıklar / Toplam Özkaynaklar",
       value: safeDivide(maddiDuranVarliklar, toplamOzkaynaklar),
-    },
-    {
-      code: "H / TA",
-      formula: "Hasılat / Ticari Alacaklar",
-      value: safeDivide(hasilat, ticariAlacaklar),
-    },
-    {
-      code: "H / MDV",
-      formula: "Hasılat / Maddi Duran Varlıklar",
-      value: safeDivide(hasilat, maddiDuranVarliklar),
     },
     {
       code: "SFVÖK-EFK / MDV",
