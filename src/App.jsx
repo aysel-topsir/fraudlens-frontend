@@ -1,4 +1,3 @@
-import SemiAgentic from "./components/SemiAgentic";
 import { useState } from "react";
 import "./App.css";
 
@@ -12,7 +11,6 @@ const translations = {
     welcomeText:
       "Bu modül, finansal verilerde hile tespiti için makine öğrenmesi modellerini kullanır ve olası riskleri analiz ederek karar süreçlerini destekler.",
     fraudDetectionSystem: "☑ HİLE TESPİT SİSTEMİ",
-    semiAgenticSystem: "⚙ YARI-AJAN DESTEKLİ HİLE TESPİT SİSTEMİ",
     infoTitle: "ⓘ Bilgi",
     infoText:
       "Bu platform, kullanıcı tarafından girilen finansal tablo kalemleri üzerinden rasyoları hesaplamak, hibrit makine öğrenmesi modelini çalıştırmak ve hile riskini değerlendirmek amacıyla tasarlanmıştır.",
@@ -119,7 +117,6 @@ const translations = {
     welcomeText:
       "This module uses machine learning models to detect fraud in financial data and supports decision-making processes by analyzing potential risks.",
     fraudDetectionSystem: "☑ FRAUD DETECTION SYSTEM",
-    semiAgenticSystem: "⚙ SEMI-AGENTIC FRAUD DETECTION SUPPORT SYSTEM",
     infoTitle: "ⓘ Information",
     infoText:
       "This platform is designed to calculate ratios from user-entered financial statement items, run the hybrid machine learning model, and evaluate fraud risk.",
@@ -817,7 +814,6 @@ function calculateFraud2Ratios(values) {
 
 function App() {
   const [language, setLanguage] = useState("tr");
-  const [activeModule, setActiveModule] = useState("fraud");
   const [fraudType, setFraudType] = useState("fraud1");
   const [currentStep, setCurrentStep] = useState(1);
   const [formValues, setFormValues] = useState({});
@@ -1076,20 +1072,9 @@ function App() {
         <div className="side-menu">
           <button
             type="button"
-            className={`side-button ${activeModule === "fraud" ? "active" : ""}`}
-            onClick={() => setActiveModule("fraud")}
+            className="side-button active"
           >
             {t.fraudDetectionSystem}
-          </button>
-
-          <button
-            type="button"
-            className={`side-button ${
-              activeModule === "semi-agentic" ? "active" : ""
-            }`}
-            onClick={() => setActiveModule("semi-agentic")}
-          >
-            {t.semiAgenticSystem}
           </button>
         </div>
 
@@ -1100,10 +1085,6 @@ function App() {
       </aside>
 
       <main className="main">
-        {activeModule === "semi-agentic" ? (
-          <SemiAgentic language={language} />
-        ) : (
-          <>
             <header className="header">
               <h1>{t.appTitle}</h1>
             </header>
@@ -1607,8 +1588,6 @@ function App() {
                 </div>
               </section>
             )}
-          </>
-        )}
       </main>
     </div>
   );
