@@ -225,7 +225,7 @@ const fraudOptions = {
       tr: "Satışların Maliyeti / Stok Hilesi",
       en: "Cost of Sales / Inventory Fraud",
     },
-    modelName: "Hybrid model_fraud1",
+    modelName: "Hybrid Stacking Model",
     description: {
       tr: "Brüt kârlılığı artırmak amacıyla satışların maliyetinin düşük gösterilmesi ve aynı tutarın stoklara ilave edilmesi.",
       en: "Understatement of cost of sales and addition of the same amount to inventories in order to increase gross profitability.",
@@ -245,7 +245,7 @@ const fraudOptions = {
       tr: "Amortisman Giderleri Hilesi",
       en: "Depreciation Expense Fraud",
     },
-    modelName: "Hybrid model_fraud2",
+    modelName: "Depreciation Expense Detection Model",
     description: {
       tr: "Dönem kârını artırmak amacıyla amortisman giderlerinin olması gerekenden eksik ayrılması.",
       en: "Understatement of depreciation expenses in order to increase period profit.",
